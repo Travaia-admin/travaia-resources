@@ -1,12 +1,16 @@
 # Travaia — Free Career OS, Designer Studio & Professional Document Tools
 
-Travaia is a free, multilingual workspace for career management, professional documents, presentations and creative studio work. Luna AI assists with writing, interview preparation and design, while the core tools work without AI.
+Travaia is a multilingual workspace for career management, document authoring, professional publishing, educational content creation and creative studio work. Luna AI assists with writing, interview preparation and design; the core tools work without AI.
 
 - **Corporate website:** [travaia.co](https://travaia.co)
 - **Career OS:** [career.travaia.co](https://career.travaia.co) — job applications, résumés, cover letters, interview preparation and occupation guides.
-- **Designer Studio:** [studio.travaia.co](https://studio.travaia.co) — professional templates, presentations, Template Press documents and creative design.
+- **Designer Studio:** [studio.travaia.co](https://studio.travaia.co) — document authoring, professional templates, presentations, Template Press documents, educational resources and creative design workflows.
 - **Free online tools (no sign-up required):** [travaia.co/en/free-tools](https://travaia.co/en/free-tools)
 - **Learning Center:** [travaia.co/en/learning-center](https://travaia.co/en/learning-center)
+
+## Pricing and access
+
+Travaia's platform functionality is **free**. Manual document creation, editing and export are free; there is **no mandatory subscription** for ordinary platform functionality. Only optional metered **AI credits** are paid. Core tools work without AI or a paid plan.
 
 ## Available in 12 languages
 
@@ -29,9 +33,10 @@ Travaia is a free, multilingual workspace for career management, professional do
 
 - Build an ATS-friendly résumé and tailored cover letter in Career OS.
 - Track job applications, interviews and follow-ups in one workspace.
-- Practise interviews with Luna AI.
+- Practise interviews with Luna AI (optional paid AI credits for metered usage).
 - Browse 1,000+ occupation guides with résumé examples and career resources.
-- Create professional documents, decks and presentations in Designer Studio.
+- Create professional documents, decks, presentations and templates in Designer Studio.
+- Work on authoring, educational content, workbooks, planners and digital product documents with templates and document tools where available.
 - Use free browser-based utilities for PDFs, images, CSV/Excel and documents.
 
 ## About this repository
