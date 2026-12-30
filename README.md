@@ -7,6 +7,7 @@ Travaia is a multilingual workspace for career management, document authoring, p
 - **Designer Studio:** [studio.travaia.co](https://studio.travaia.co) — document authoring, professional templates, presentations, Template Press documents, educational resources and creative design workflows.
 - **Free online tools (no sign-up required):** [travaia.co/en/free-tools](https://travaia.co/en/free-tools)
 - **Learning Center:** [travaia.co/en/learning-center](https://travaia.co/en/learning-center)
+- **Instructional Design Starter Pack:** [instructional-design-starter-pack.md](instructional-design-starter-pack.md) — six free editable training templates and a four-document structure for small L&D teams. Starting points, not standards-aligned curricula or client work.
 
 ## Pricing and access
 
@@ -38,6 +39,7 @@ Travaia's platform functionality is **free**. Manual document creation, editing 
 - Create professional documents, decks, presentations and templates in Designer Studio.
 - Work on authoring, educational content, workbooks, planners and digital product documents with templates and document tools where available.
 - Use free browser-based utilities for PDFs, images, CSV/Excel and documents.
+- Starting points for training and learning documents: see the [Instructional Design Starter Pack](instructional-design-starter-pack.md).
 
 ## About this repository
 
